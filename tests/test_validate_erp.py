@@ -67,3 +67,41 @@ def test_cumulative_receipts_exceed_ordered_quantity():
 
     assert len(errors) == 1
     assert "cumulative received quantity is 12" in errors[0]
+
+from scripts.validate_erp import validate_purchase_order_dates
+
+
+def test_purchase_order_with_consistent_dates():
+    purchase_orders = [
+        {
+            "po_id": "PO001",
+            "order_date": "2026-10-10"
+        },
+        {
+            "po_id": "PO001",
+            "order_date": "2026-10-10"
+        }
+    ]
+
+    errors = validate_purchase_order_dates(purchase_orders)
+
+    assert errors == []
+
+
+def test_purchase_order_with_inconsistent_dates():
+    purchase_orders = [
+        {
+            "po_id": "PO001",
+            "order_date": "2026-10-10"
+        },
+        {
+            "po_id": "PO001",
+            "order_date": "2026-10-12"
+        }
+    ]
+
+    errors = validate_purchase_order_dates(purchase_orders)
+
+    assert len(errors) == 1
+    assert "PO001" in errors[0]
+    assert "inconsistent order dates" in errors[0]
