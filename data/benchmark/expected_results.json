@@ -1,0 +1,239 @@
+[
+  {
+    "benchmark_id": "INV-001",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-002",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-003",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-004",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-005",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-006",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-007",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-008",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-009",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-010",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [
+      "Lines 1 and 2 share SKU MON001 and unit price 1500.00. The line number is required to keep them apart."
+    ],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-011",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [
+      "Lines 1 and 2 share SKU HDD001 and unit price 800.00. Match on line number."
+    ],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-012",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [
+      "Chair lines 1 and 2 share SKU CHA001 and unit price 1200.00. Match on line number."
+    ],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-013",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-014",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [
+      "PO011 line 2 is not billed. Ordered 19, GR025 received 5. That omission is not an anomaly."
+    ],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-015",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [
+      "PO017 line 3 is not billed. Ordered 6, GR037 received 4 on 2026-10-30, after this invoice date. That is not an anomaly."
+    ],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-016",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-017",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [
+      "Monitor lines 2 and 3 share SKU MON001 and unit price 1500.00. Match on line number."
+    ],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-018",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-019",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [
+      "6 ordered units remain unbilled. The billed quantity equals the receipt, so it does not exceed the order or the receipt."
+    ],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-020",
+    "expected_status": "ACCEPT",
+    "primary_anomaly": null,
+    "secondary_observations": [
+      "3 ordered chairs on line 1 remain unbilled. Line 1 equals the receipt and stays within the order."
+    ],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-021",
+    "expected_status": "REJECT",
+    "primary_anomaly": "DUPLICATE_INVOICE",
+    "secondary_observations": [
+      "Exact copy of INV-001, including supplier invoice number FAC-2026-0040. The duplicate key is (SUP003, FAC-2026-0040). Content alone would be acceptable. Only benchmark_id differs."
+    ],
+    "duplicate_of": "INV-001"
+  },
+  {
+    "benchmark_id": "INV-022",
+    "expected_status": "REJECT",
+    "primary_anomaly": "INCORRECT_UNIT_PRICE",
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-023",
+    "expected_status": "REJECT",
+    "primary_anomaly": "INCORRECT_UNIT_PRICE",
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-024",
+    "expected_status": "REJECT",
+    "primary_anomaly": "INVOICE_QTY_EXCEEDS_ORDERED",
+    "secondary_observations": [
+      "Quantity 4 is also above the received quantity of 3. Received equals ordered, so INVOICE_QTY_EXCEEDS_RECEIVED does not fire."
+    ],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-025",
+    "expected_status": "REJECT",
+    "primary_anomaly": "INVOICE_QTY_EXCEEDS_ORDERED",
+    "secondary_observations": [
+      "Quantity 3 is also above the received quantity of 2. Received equals ordered, so INVOICE_QTY_EXCEEDS_RECEIVED does not fire.",
+      "PO030 line 2 is not billed. Ordered 11, GR059 received 11."
+    ],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-026",
+    "expected_status": "REJECT",
+    "primary_anomaly": "MISSING_GOODS_RECEIPT",
+    "secondary_observations": [
+      "Quantity equals the order, so INVOICE_QTY_EXCEEDS_ORDERED does not fire. Quantity is above a received quantity of 0, but MISSING_GOODS_RECEIPT takes precedence because no receipt row exists."
+    ],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-027",
+    "expected_status": "REJECT",
+    "primary_anomaly": "INVOICE_QTY_EXCEEDS_RECEIVED",
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-028",
+    "expected_status": "REJECT",
+    "primary_anomaly": "INCORRECT_VAT",
+    "secondary_observations": [],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-029",
+    "expected_status": "REJECT",
+    "primary_anomaly": "UNKNOWN_SUPPLIER",
+    "secondary_observations": [
+      "PO022 belongs to SUP008 Maghreb Office. That supplier/PO mismatch is not a second planted anomaly. Currency and VAT match the purchase order."
+    ],
+    "duplicate_of": null
+  },
+  {
+    "benchmark_id": "INV-030",
+    "expected_status": "REJECT",
+    "primary_anomaly": "INCORRECT_CURRENCY",
+    "secondary_observations": [],
+    "duplicate_of": null
+  }
+]
