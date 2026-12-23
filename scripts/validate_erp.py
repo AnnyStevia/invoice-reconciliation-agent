@@ -201,7 +201,33 @@ def validate_erp(suppliers, purchase_orders, goods_receipts):
         )
     )
 
+    errors.extend(
+        validate_purchase_order_dates(purchase_orders)
+    )
+
     return errors
+
+def validate_purchase_order_dates(purchase_orders):
+    """
+    Ensure all lines of a purchase order share the same date.
+    """
+
+    order_dates = {}
+    errors = []
+
+    for order in purchase_orders:
+        po_id = order["po_id"]
+        order_date = order["order_date"]
+
+        if po_id in order_dates:
+            if order_dates[po_id] != order_date:
+                errors.append(
+                    f"Purchase order {po_id} has inconsistent order dates."
+                )
+        else:
+            order_dates[po_id] = order_date
+
+    return errors    
 
 
 

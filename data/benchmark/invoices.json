@@ -1,0 +1,932 @@
+[
+  {
+    "benchmark_id": "INV-001",
+    "supplier_invoice_number": "FAC-2026-0040",
+    "supplier_name": "Maroc Digital",
+    "purchase_order_id": "PO040",
+    "invoice_date": "2026-07-20",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 6,
+        "unit_price": 1500.00,
+        "net_amount": 9000.00,
+        "vat_amount": 1800.00,
+        "gross_amount": 10800.00
+      }
+    ],
+    "net_amount": 9000.00,
+    "vat_amount": 1800.00,
+    "gross_amount": 10800.00
+  },
+  {
+    "benchmark_id": "INV-002",
+    "supplier_invoice_number": "FAC-2026-0006",
+    "supplier_name": "Casablanca Electronics",
+    "purchase_order_id": "PO006",
+    "invoice_date": "2026-06-26",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "HDD001",
+        "description": "External Hard Drive",
+        "quantity": 19,
+        "unit_price": 800.00,
+        "net_amount": 15200.00,
+        "vat_amount": 3040.00,
+        "gross_amount": 18240.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "MOU001",
+        "description": "Wireless Mouse",
+        "quantity": 3,
+        "unit_price": 120.00,
+        "net_amount": 360.00,
+        "vat_amount": 72.00,
+        "gross_amount": 432.00
+      },
+      {
+        "po_line_number": 3,
+        "sku": "LAP001",
+        "description": "Laptop Dell",
+        "quantity": 8,
+        "unit_price": 5000.00,
+        "net_amount": 40000.00,
+        "vat_amount": 8000.00,
+        "gross_amount": 48000.00
+      }
+    ],
+    "net_amount": 55560.00,
+    "vat_amount": 11112.00,
+    "gross_amount": 66672.00
+  },
+  {
+    "benchmark_id": "INV-003",
+    "supplier_invoice_number": "FAC-2026-0009",
+    "supplier_name": "Euro Supplies",
+    "purchase_order_id": "PO009",
+    "invoice_date": "2026-09-27",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 20,
+        "unit_price": 1500.00,
+        "net_amount": 30000.00,
+        "vat_amount": 6000.00,
+        "gross_amount": 36000.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "KEY001",
+        "description": "Wireless Keyboard",
+        "quantity": 18,
+        "unit_price": 200.00,
+        "net_amount": 3600.00,
+        "vat_amount": 720.00,
+        "gross_amount": 4320.00
+      },
+      {
+        "po_line_number": 3,
+        "sku": "MOU001",
+        "description": "Wireless Mouse",
+        "quantity": 6,
+        "unit_price": 120.00,
+        "net_amount": 720.00,
+        "vat_amount": 144.00,
+        "gross_amount": 864.00
+      }
+    ],
+    "net_amount": 34320.00,
+    "vat_amount": 6864.00,
+    "gross_amount": 41184.00
+  },
+  {
+    "benchmark_id": "INV-004",
+    "supplier_invoice_number": "FAC-2026-0014",
+    "supplier_name": "North Africa Solutions",
+    "purchase_order_id": "PO014",
+    "invoice_date": "2026-08-25",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "HDD001",
+        "description": "External Hard Drive",
+        "quantity": 8,
+        "unit_price": 800.00,
+        "net_amount": 6400.00,
+        "vat_amount": 1280.00,
+        "gross_amount": 7680.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "KEY001",
+        "description": "Wireless Keyboard",
+        "quantity": 17,
+        "unit_price": 200.00,
+        "net_amount": 3400.00,
+        "vat_amount": 680.00,
+        "gross_amount": 4080.00
+      },
+      {
+        "po_line_number": 3,
+        "sku": "CHA001",
+        "description": "Office Chair",
+        "quantity": 3,
+        "unit_price": 1200.00,
+        "net_amount": 3600.00,
+        "vat_amount": 720.00,
+        "gross_amount": 4320.00
+      }
+    ],
+    "net_amount": 13400.00,
+    "vat_amount": 2680.00,
+    "gross_amount": 16080.00
+  },
+  {
+    "benchmark_id": "INV-005",
+    "supplier_invoice_number": "FAC-2026-0026",
+    "supplier_name": "Global Systems",
+    "purchase_order_id": "PO026",
+    "invoice_date": "2026-06-27",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "LAP001",
+        "description": "Laptop Dell",
+        "quantity": 8,
+        "unit_price": 5000.00,
+        "net_amount": 40000.00,
+        "vat_amount": 8000.00,
+        "gross_amount": 48000.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 2,
+        "unit_price": 1500.00,
+        "net_amount": 3000.00,
+        "vat_amount": 600.00,
+        "gross_amount": 3600.00
+      },
+      {
+        "po_line_number": 3,
+        "sku": "HDD001",
+        "description": "External Hard Drive",
+        "quantity": 3,
+        "unit_price": 800.00,
+        "net_amount": 2400.00,
+        "vat_amount": 480.00,
+        "gross_amount": 2880.00
+      }
+    ],
+    "net_amount": 45400.00,
+    "vat_amount": 9080.00,
+    "gross_amount": 54480.00
+  },
+  {
+    "benchmark_id": "INV-006",
+    "supplier_invoice_number": "FAC-2026-0013",
+    "supplier_name": "Maroc Digital",
+    "purchase_order_id": "PO013",
+    "invoice_date": "2026-10-22",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "MOU001",
+        "description": "Wireless Mouse",
+        "quantity": 18,
+        "unit_price": 120.00,
+        "net_amount": 2160.00,
+        "vat_amount": 432.00,
+        "gross_amount": 2592.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "PRI001",
+        "description": "Office Printer",
+        "quantity": 19,
+        "unit_price": 2500.00,
+        "net_amount": 47500.00,
+        "vat_amount": 9500.00,
+        "gross_amount": 57000.00
+      }
+    ],
+    "net_amount": 49660.00,
+    "vat_amount": 9932.00,
+    "gross_amount": 59592.00
+  },
+  {
+    "benchmark_id": "INV-007",
+    "supplier_invoice_number": "FAC-2026-0010",
+    "supplier_name": "Maghreb Office",
+    "purchase_order_id": "PO010",
+    "invoice_date": "2026-09-22",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "MOU001",
+        "description": "Wireless Mouse",
+        "quantity": 11,
+        "unit_price": 120.00,
+        "net_amount": 1320.00,
+        "vat_amount": 264.00,
+        "gross_amount": 1584.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "LAP001",
+        "description": "Laptop Dell",
+        "quantity": 8,
+        "unit_price": 5000.00,
+        "net_amount": 40000.00,
+        "vat_amount": 8000.00,
+        "gross_amount": 48000.00
+      }
+    ],
+    "net_amount": 41320.00,
+    "vat_amount": 8264.00,
+    "gross_amount": 49584.00
+  },
+  {
+    "benchmark_id": "INV-008",
+    "supplier_invoice_number": "FAC-2026-0027",
+    "supplier_name": "Euro Supplies",
+    "purchase_order_id": "PO027",
+    "invoice_date": "2026-08-02",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "MOU001",
+        "description": "Wireless Mouse",
+        "quantity": 18,
+        "unit_price": 120.00,
+        "net_amount": 2160.00,
+        "vat_amount": 432.00,
+        "gross_amount": 2592.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "KEY001",
+        "description": "Wireless Keyboard",
+        "quantity": 19,
+        "unit_price": 200.00,
+        "net_amount": 3800.00,
+        "vat_amount": 760.00,
+        "gross_amount": 4560.00
+      }
+    ],
+    "net_amount": 5960.00,
+    "vat_amount": 1192.00,
+    "gross_amount": 7152.00
+  },
+  {
+    "benchmark_id": "INV-009",
+    "supplier_invoice_number": "FAC-2026-0037",
+    "supplier_name": "Casablanca Electronics",
+    "purchase_order_id": "PO037",
+    "invoice_date": "2026-09-18",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "USB001",
+        "description": "USB Flash Drive",
+        "quantity": 18,
+        "unit_price": 100.00,
+        "net_amount": 1800.00,
+        "vat_amount": 360.00,
+        "gross_amount": 2160.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "CHA001",
+        "description": "Office Chair",
+        "quantity": 5,
+        "unit_price": 1200.00,
+        "net_amount": 6000.00,
+        "vat_amount": 1200.00,
+        "gross_amount": 7200.00
+      }
+    ],
+    "net_amount": 7800.00,
+    "vat_amount": 1560.00,
+    "gross_amount": 9360.00
+  },
+  {
+    "benchmark_id": "INV-010",
+    "supplier_invoice_number": "FAC-2026-0004",
+    "supplier_name": "Euro Supplies",
+    "purchase_order_id": "PO004",
+    "invoice_date": "2026-11-06",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 13,
+        "unit_price": 1500.00,
+        "net_amount": 19500.00,
+        "vat_amount": 3900.00,
+        "gross_amount": 23400.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 12,
+        "unit_price": 1500.00,
+        "net_amount": 18000.00,
+        "vat_amount": 3600.00,
+        "gross_amount": 21600.00
+      }
+    ],
+    "net_amount": 37500.00,
+    "vat_amount": 7500.00,
+    "gross_amount": 45000.00
+  },
+  {
+    "benchmark_id": "INV-011",
+    "supplier_invoice_number": "FAC-2026-0008",
+    "supplier_name": "Casablanca Electronics",
+    "purchase_order_id": "PO008",
+    "invoice_date": "2026-06-16",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "HDD001",
+        "description": "External Hard Drive",
+        "quantity": 6,
+        "unit_price": 800.00,
+        "net_amount": 4800.00,
+        "vat_amount": 960.00,
+        "gross_amount": 5760.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "HDD001",
+        "description": "External Hard Drive",
+        "quantity": 12,
+        "unit_price": 800.00,
+        "net_amount": 9600.00,
+        "vat_amount": 1920.00,
+        "gross_amount": 11520.00
+      }
+    ],
+    "net_amount": 14400.00,
+    "vat_amount": 2880.00,
+    "gross_amount": 17280.00
+  },
+  {
+    "benchmark_id": "INV-012",
+    "supplier_invoice_number": "FAC-2026-0024",
+    "supplier_name": "North Africa Solutions",
+    "purchase_order_id": "PO024",
+    "invoice_date": "2026-08-31",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "CHA001",
+        "description": "Office Chair",
+        "quantity": 17,
+        "unit_price": 1200.00,
+        "net_amount": 20400.00,
+        "vat_amount": 4080.00,
+        "gross_amount": 24480.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "CHA001",
+        "description": "Office Chair",
+        "quantity": 4,
+        "unit_price": 1200.00,
+        "net_amount": 4800.00,
+        "vat_amount": 960.00,
+        "gross_amount": 5760.00
+      },
+      {
+        "po_line_number": 3,
+        "sku": "MOU001",
+        "description": "Wireless Mouse",
+        "quantity": 8,
+        "unit_price": 120.00,
+        "net_amount": 960.00,
+        "vat_amount": 192.00,
+        "gross_amount": 1152.00
+      }
+    ],
+    "net_amount": 26160.00,
+    "vat_amount": 5232.00,
+    "gross_amount": 31392.00
+  },
+  {
+    "benchmark_id": "INV-013",
+    "supplier_invoice_number": "FAC-2026-0036",
+    "supplier_name": "Euro Supplies",
+    "purchase_order_id": "PO036",
+    "invoice_date": "2026-11-17",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "KEY001",
+        "description": "Wireless Keyboard",
+        "quantity": 13,
+        "unit_price": 200.00,
+        "net_amount": 2600.00,
+        "vat_amount": 520.00,
+        "gross_amount": 3120.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "LAP001",
+        "description": "Laptop Dell",
+        "quantity": 13,
+        "unit_price": 5000.00,
+        "net_amount": 65000.00,
+        "vat_amount": 13000.00,
+        "gross_amount": 78000.00
+      }
+    ],
+    "net_amount": 67600.00,
+    "vat_amount": 13520.00,
+    "gross_amount": 81120.00
+  },
+  {
+    "benchmark_id": "INV-014",
+    "supplier_invoice_number": "FAC-2026-0011",
+    "supplier_name": "Atlas Tech",
+    "purchase_order_id": "PO011",
+    "invoice_date": "2026-08-22",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "PRI001",
+        "description": "Office Printer",
+        "quantity": 3,
+        "unit_price": 2500.00,
+        "net_amount": 7500.00,
+        "vat_amount": 1500.00,
+        "gross_amount": 9000.00
+      }
+    ],
+    "net_amount": 7500.00,
+    "vat_amount": 1500.00,
+    "gross_amount": 9000.00
+  },
+  {
+    "benchmark_id": "INV-015",
+    "supplier_invoice_number": "FAC-2026-0017",
+    "supplier_name": "Atlas Tech",
+    "purchase_order_id": "PO017",
+    "invoice_date": "2026-10-28",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "PRI001",
+        "description": "Office Printer",
+        "quantity": 11,
+        "unit_price": 2500.00,
+        "net_amount": 27500.00,
+        "vat_amount": 5500.00,
+        "gross_amount": 33000.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 10,
+        "unit_price": 1500.00,
+        "net_amount": 15000.00,
+        "vat_amount": 3000.00,
+        "gross_amount": 18000.00
+      }
+    ],
+    "net_amount": 42500.00,
+    "vat_amount": 8500.00,
+    "gross_amount": 51000.00
+  },
+  {
+    "benchmark_id": "INV-016",
+    "supplier_invoice_number": "FAC-2026-0031",
+    "supplier_name": "Global Systems",
+    "purchase_order_id": "PO031",
+    "invoice_date": "2026-10-17",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "MOU001",
+        "description": "Wireless Mouse",
+        "quantity": 18,
+        "unit_price": 120.00,
+        "net_amount": 2160.00,
+        "vat_amount": 432.00,
+        "gross_amount": 2592.00
+      }
+    ],
+    "net_amount": 2160.00,
+    "vat_amount": 432.00,
+    "gross_amount": 2592.00
+  },
+  {
+    "benchmark_id": "INV-017",
+    "supplier_invoice_number": "FAC-2026-0005",
+    "supplier_name": "Techno Distribution",
+    "purchase_order_id": "PO005",
+    "invoice_date": "2026-09-28",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "LAP001",
+        "description": "Laptop Dell",
+        "quantity": 15,
+        "unit_price": 5000.00,
+        "net_amount": 75000.00,
+        "vat_amount": 15000.00,
+        "gross_amount": 90000.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 13,
+        "unit_price": 1500.00,
+        "net_amount": 19500.00,
+        "vat_amount": 3900.00,
+        "gross_amount": 23400.00
+      },
+      {
+        "po_line_number": 3,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 18,
+        "unit_price": 1500.00,
+        "net_amount": 27000.00,
+        "vat_amount": 5400.00,
+        "gross_amount": 32400.00
+      }
+    ],
+    "net_amount": 121500.00,
+    "vat_amount": 24300.00,
+    "gross_amount": 145800.00
+  },
+  {
+    "benchmark_id": "INV-018",
+    "supplier_invoice_number": "FAC-2026-0033",
+    "supplier_name": "Maghreb Office",
+    "purchase_order_id": "PO033",
+    "invoice_date": "2026-11-13",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "CHA001",
+        "description": "Office Chair",
+        "quantity": 18,
+        "unit_price": 1200.00,
+        "net_amount": 21600.00,
+        "vat_amount": 4320.00,
+        "gross_amount": 25920.00
+      }
+    ],
+    "net_amount": 21600.00,
+    "vat_amount": 4320.00,
+    "gross_amount": 25920.00
+  },
+  {
+    "benchmark_id": "INV-019",
+    "supplier_invoice_number": "FAC-2026-0001",
+    "supplier_name": "North Africa Solutions",
+    "purchase_order_id": "PO001",
+    "invoice_date": "2026-11-25",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 1,
+        "unit_price": 1500.00,
+        "net_amount": 1500.00,
+        "vat_amount": 300.00,
+        "gross_amount": 1800.00
+      }
+    ],
+    "net_amount": 1500.00,
+    "vat_amount": 300.00,
+    "gross_amount": 1800.00
+  },
+  {
+    "benchmark_id": "INV-020",
+    "supplier_invoice_number": "FAC-2026-0016",
+    "supplier_name": "Global Systems",
+    "purchase_order_id": "PO016",
+    "invoice_date": "2026-08-30",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "CHA001",
+        "description": "Office Chair",
+        "quantity": 14,
+        "unit_price": 1200.00,
+        "net_amount": 16800.00,
+        "vat_amount": 3360.00,
+        "gross_amount": 20160.00
+      },
+      {
+        "po_line_number": 2,
+        "sku": "PRI001",
+        "description": "Office Printer",
+        "quantity": 18,
+        "unit_price": 2500.00,
+        "net_amount": 45000.00,
+        "vat_amount": 9000.00,
+        "gross_amount": 54000.00
+      }
+    ],
+    "net_amount": 61800.00,
+    "vat_amount": 12360.00,
+    "gross_amount": 74160.00
+  },
+  {
+    "benchmark_id": "INV-021",
+    "supplier_invoice_number": "FAC-2026-0040",
+    "supplier_name": "Maroc Digital",
+    "purchase_order_id": "PO040",
+    "invoice_date": "2026-07-20",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 6,
+        "unit_price": 1500.00,
+        "net_amount": 9000.00,
+        "vat_amount": 1800.00,
+        "gross_amount": 10800.00
+      }
+    ],
+    "net_amount": 9000.00,
+    "vat_amount": 1800.00,
+    "gross_amount": 10800.00
+  },
+  {
+    "benchmark_id": "INV-022",
+    "supplier_invoice_number": "FAC-2026-0007",
+    "supplier_name": "Casablanca Electronics",
+    "purchase_order_id": "PO007",
+    "invoice_date": "2026-09-29",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 13,
+        "unit_price": 1650.00,
+        "net_amount": 21450.00,
+        "vat_amount": 4290.00,
+        "gross_amount": 25740.00
+      }
+    ],
+    "net_amount": 21450.00,
+    "vat_amount": 4290.00,
+    "gross_amount": 25740.00
+  },
+  {
+    "benchmark_id": "INV-023",
+    "supplier_invoice_number": "FAC-2026-0029",
+    "supplier_name": "Global Systems",
+    "purchase_order_id": "PO029",
+    "invoice_date": "2026-08-17",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "HDD001",
+        "description": "External Hard Drive",
+        "quantity": 14,
+        "unit_price": 750.00,
+        "net_amount": 10500.00,
+        "vat_amount": 2100.00,
+        "gross_amount": 12600.00
+      }
+    ],
+    "net_amount": 10500.00,
+    "vat_amount": 2100.00,
+    "gross_amount": 12600.00
+  },
+  {
+    "benchmark_id": "INV-024",
+    "supplier_invoice_number": "FAC-2026-0021",
+    "supplier_name": "Atlas Tech",
+    "purchase_order_id": "PO021",
+    "invoice_date": "2026-07-12",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 4,
+        "unit_price": 1500.00,
+        "net_amount": 6000.00,
+        "vat_amount": 1200.00,
+        "gross_amount": 7200.00
+      }
+    ],
+    "net_amount": 6000.00,
+    "vat_amount": 1200.00,
+    "gross_amount": 7200.00
+  },
+  {
+    "benchmark_id": "INV-025",
+    "supplier_invoice_number": "FAC-2026-0030",
+    "supplier_name": "North Africa Solutions",
+    "purchase_order_id": "PO030",
+    "invoice_date": "2026-11-12",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "MON001",
+        "description": "Monitor 24 inches",
+        "quantity": 3,
+        "unit_price": 1500.00,
+        "net_amount": 4500.00,
+        "vat_amount": 900.00,
+        "gross_amount": 5400.00
+      }
+    ],
+    "net_amount": 4500.00,
+    "vat_amount": 900.00,
+    "gross_amount": 5400.00
+  },
+  {
+    "benchmark_id": "INV-026",
+    "supplier_invoice_number": "FAC-2026-0039",
+    "supplier_name": "Atlas Tech",
+    "purchase_order_id": "PO039",
+    "invoice_date": "2026-07-01",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "CHA001",
+        "description": "Office Chair",
+        "quantity": 17,
+        "unit_price": 1200.00,
+        "net_amount": 20400.00,
+        "vat_amount": 4080.00,
+        "gross_amount": 24480.00
+      }
+    ],
+    "net_amount": 20400.00,
+    "vat_amount": 4080.00,
+    "gross_amount": 24480.00
+  },
+  {
+    "benchmark_id": "INV-027",
+    "supplier_invoice_number": "FAC-2026-0012",
+    "supplier_name": "Techno Distribution",
+    "purchase_order_id": "PO012",
+    "invoice_date": "2026-07-29",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "USB001",
+        "description": "USB Flash Drive",
+        "quantity": 15,
+        "unit_price": 100.00,
+        "net_amount": 1500.00,
+        "vat_amount": 300.00,
+        "gross_amount": 1800.00
+      }
+    ],
+    "net_amount": 1500.00,
+    "vat_amount": 300.00,
+    "gross_amount": 1800.00
+  },
+  {
+    "benchmark_id": "INV-028",
+    "supplier_invoice_number": "FAC-2026-0015",
+    "supplier_name": "Atlas Tech",
+    "purchase_order_id": "PO015",
+    "invoice_date": "2026-10-27",
+    "currency": "MAD",
+    "vat_rate": 0.07,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "KEY001",
+        "description": "Wireless Keyboard",
+        "quantity": 14,
+        "unit_price": 200.00,
+        "net_amount": 2800.00,
+        "vat_amount": 196.00,
+        "gross_amount": 2996.00
+      }
+    ],
+    "net_amount": 2800.00,
+    "vat_amount": 196.00,
+    "gross_amount": 2996.00
+  },
+  {
+    "benchmark_id": "INV-029",
+    "supplier_invoice_number": "FAC-2026-0022",
+    "supplier_name": "Sahara Import",
+    "purchase_order_id": "PO022",
+    "invoice_date": "2026-07-09",
+    "currency": "MAD",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "KEY001",
+        "description": "Wireless Keyboard",
+        "quantity": 5,
+        "unit_price": 200.00,
+        "net_amount": 1000.00,
+        "vat_amount": 200.00,
+        "gross_amount": 1200.00
+      }
+    ],
+    "net_amount": 1000.00,
+    "vat_amount": 200.00,
+    "gross_amount": 1200.00
+  },
+  {
+    "benchmark_id": "INV-030",
+    "supplier_invoice_number": "FAC-2026-0028",
+    "supplier_name": "Maghreb Office",
+    "purchase_order_id": "PO028",
+    "invoice_date": "2026-07-30",
+    "currency": "EUR",
+    "vat_rate": 0.20,
+    "lines": [
+      {
+        "po_line_number": 1,
+        "sku": "USB001",
+        "description": "USB Flash Drive",
+        "quantity": 7,
+        "unit_price": 100.00,
+        "net_amount": 700.00,
+        "vat_amount": 140.00,
+        "gross_amount": 840.00
+      }
+    ],
+    "net_amount": 700.00,
+    "vat_amount": 140.00,
+    "gross_amount": 840.00
+  }
+]

@@ -130,6 +130,10 @@ def generate_purchase_orders(suppliers, number_of_orders=40):
         # Generate between 1 and 3 order lines
         number_of_lines = random.randint(1, 3)
 
+        order_date = REFERENCE_DATE - timedelta(
+            days=random.randint(15, 180)
+        )
+
         for line_number in range(1, number_of_lines + 1):
 
             # Select a product from our catalog
@@ -137,11 +141,6 @@ def generate_purchase_orders(suppliers, number_of_orders=40):
 
             # Generate the ordered quantity
             quantity = random.randint(1, 20)
-
-            # Generate the order date
-            order_date = date.today() - timedelta(
-                days=random.randint(1, 180)
-            )
 
             order_line = {
                 "po_id": po_id,
